@@ -1,0 +1,31 @@
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+.env
+*.env
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── OS Files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Original project files (retained locally for reference only) ──────────────
+Customer_Shopping_Behavior_Analysis.ipynb
+customer_behavior_sql_queries.sql
+customer_behavior_dashboard.pbix
+Customer-Shopping-Behavior-Analysis.pptx
+customer_shopping_behavior.csv
+Business Problem  Document.pdf
+Customer Shopping Behavior Analysis.pdf
